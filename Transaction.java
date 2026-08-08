@@ -1,8 +1,11 @@
 public class Transaction {
 
-	private string itemName;
-	private string paymentMethod;	
+	private String itemName;
+
+	private String paymentMethod;
+
 	private double tax;
+
 	private double totalCost;
 
 	public void isValidated() {

@@ -1,10 +1,12 @@
 public class User {
 
-	public string firstName;
-	public string lastName;
+	public String firstName;
+
+	public String lastName;
+
 	public int accountID;
-	
-	private string userType;
+
+	private String userType;
 
 	/**
 	 * 
